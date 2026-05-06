@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Pass Application</title>
+</head>
+<body>
+<h3 align="center">GENERAL BUS PASS APPLICATION</h3>
+<form>
+    <fieldset>
+        <legend>Applicant Details</legend>
+
+        Name: <input type="text" name="name" maxlength="20" required><br><br>
+
+        Father's / Guardian's Name:
+        <input type="text" name="father" required><br><br>
+
+        Date of Birth:
+        <input type="date" name="dob" required><br><br>
+
+        Gender:
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Male<br><br>
+
+        Aadhaar No:
+        <input type="text" name="aadhaar"><br><br>
+
+        WhatsApp No:
+        <input type="text" name="phone" required><br><br>
+
+        Email ID:
+        <input type="email" name="email"><br><br>
+
+        Photo:
+        <input type="file" name="photo"><br><br>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Residential Address Details</legend>
+
+        Address:<br>
+        <textarea rows="3" cols="30" maxlength="20" required></textarea><br><br>
+
+        District:
+        <select>
+            <option>----Select----</option>
+            <option>GUNTUR</option>
+            <option>PALNADU</option>
+            <option>NELLORE</option>
+        </select><br><br>
+
+        Mandal:
+        <select>
+            <option>----Select----</option>
+            <option>CHILAKALURIPET</option>
+            <option>NARASAROPET</option>
+            <option>PARCHURU</option>
+        </select><br><br>
+
+        Village:
+        <select>
+            <option>----Select----</option>
+            <option>MANUKONDAVARI PALEM</option>
+            <option>PASUMARRU</option>
+            <option>THIMARAJUPALEM</option>
+        </select><br><br>
+
+        Pincode:
+        <input type="text" name="pincode"><br><br>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Pass Type Details</legend>
+
+        City:
+        <select>
+            <option>ANDHRA PRADESH</option>
+        </select><br><br>
+
+        Pass Type:
+        <select>
+            <option>----Select----</option>
+            <option>Student Pass</option>
+            <option>General Pass</option>
+        </select>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Mode of Payment & Pass Collection</legend>
+
+        Payment Mode:
+        <select>
+            <option>Select Payment Mode</option>
+            <option>Online</option>
+            <option>Offline</option>
+        </select><br><br>
+
+        Pass Delivery Mode:
+        <select>
+            <option>Select Pass Delivery Mode</option>
+            <option>Courier</option>
+            <option>Center Pickup</option>
+        </select><br><br>
+
+        Center for Collection:
+        <select>
+            <option>----Select----</option>
+            <option>ANDHRA PRADESH Center</option>
+        </select>
+    </fieldset>
+    <br>
+</form>
+</body>
+</html>
